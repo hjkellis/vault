@@ -1,6 +1,6 @@
 ---
 date: 2026-12-12 18:44
-updated: 2026-12-12 22:48
+updated: 2026-12-13 14:45
 tags:
   - math/transforms
   - "#type/concept"
@@ -46,14 +46,13 @@ $$
 ## Intuition
 The Fourier Transform is effectively taking advantage of [[Orthogonal Vectors]] with [[Euler's Formula|Euler's Complex Exponentials]]
 $$
-
 \begin{align*}
 F(\omega) &= \int^\infty_{-\infty} f(t)e^{-i\omega t}dt\\
-F(\omega) &= \int^{\infty}_{-\infty}f(t)[\cos(\omega t)-j\sin(\omega t)]dt
 \end{align*}
-
 $$
 
-#TODO: How is the multiplication of the function with a complex value an inner product?
+In effect, we are representing frequencies as vectors using [[Euler's Formula]]
+
+The Fourier Transform is then taking the [[Inner Product]] (hence the conjugate $e^{-iwt}$) of the input function and every frequency. If you imaging the Complex Exponentials as vectors, we can see that the higher the similarity is the higher the inner product will be, whereas if they are [[Orthogonal | Orthogonality]] the inner product will be zero, and if they are opposite directions value will become negative.
 
 Related: [[Laplace Transform]], [[Discrete Fourier Transform]], [[Z Transform]]
