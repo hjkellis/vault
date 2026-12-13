@@ -1,7 +1,8 @@
 {
   "vimMode": true,
   "userIgnoreFilters": [
-    "Templates/"
+    "Templates/",
+    "Journal/"
   ],
   "alwaysUpdateLinks": true
 }

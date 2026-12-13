@@ -1,15 +1,15 @@
 ---
 date: 2026-12-12 19:06
-updated: 2026-12-12 19:43
+updated: 2026-12-12 22:40
 tags:
-  - type/concept
   - math/linear-algebra
+  - type/concept
 aliases:
   - Orthogonality of Vectors
   - Orthogonality
 ---
 # Orthogonal Vectors
-Two vectors are orthogonal if their [[Inner Product]] is equal zero. Geometrically, this looks like the two vectors forming a $90\degree$ angle.
+Two vectors are orthogonal if their [[Inner Product]] is equal to zero. Geometrically, this looks like the two vectors forming a $90\degree$ angle.
 ## Formulation
 Mathematically, two vectors are orthogonal if their **[[Dot Product]] is equal to zero**.
 $$
@@ -20,4 +20,4 @@ $$
 \end{align}
 $$
 
-Related: [[Orthonormal Vectors]]
+Related: 
