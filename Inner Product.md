@@ -1,6 +1,6 @@
 ---
 date: 2026-12-13 13:43
-updated: 2026-12-13 14:28
+updated: 2026-12-14 20:59
 tags:
   - type/concept
   - math/geometry
@@ -28,7 +28,13 @@ An inner product on a vector space must satisfy three conditions:
 ## Euclidean Space
 In [[Euclidean Space]] the inner product operation is the [[Dot Product]]. For a 3D vector space:
 $$
+\langle\vec{x},\vec{y}\rangle := \vec{x}\cdot\vec{y}
+$$
+
+Where the dot product is:
+$$
 \begin{align*}
+
 \vec{x}\cdot\vec{y}&=x_1y_1 + x_2y_2 + x_3y_3 \\
 \vec{x}\cdot\vec{y}&=|\vec{x}||\vec{y}|\cos(\theta)
 \end{align*}
@@ -36,7 +42,7 @@ $$
 ## Complex Vector Space
 In [[Complex Vector Space]] the inner product generalizes the dot product while taking the complex conjugate so that the vector still obeys the positive-definiteness rule and stays a real non-negative number.
 $$
-\langle\vec{x}, \vec{y}\rangle= \sum^n_{k=1}x_k\overline{y_k}
+\langle\vec{x}, \vec{y}\rangle:= \sum^n_{k=1}x_k\overline{y_k}
 $$
 
 Related: [[Dot Product]]
