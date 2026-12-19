@@ -1,6 +1,6 @@
 ---
 date: 2026-12-12 18:51
-updated: 2026-12-13 20:33
+updated: 2026-12-19 16:52
 tags:
   - type/concept
   - math/linear-algebra

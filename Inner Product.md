@@ -1,6 +1,6 @@
 ---
 date: 2026-12-13 13:43
-updated: 2026-12-14 20:59
+updated: 2026-12-18 18:39
 tags:
   - type/concept
   - math/geometry
@@ -13,7 +13,7 @@ An inner product is an operation between two vectors that results in a scalar ou
 Inner products allow for the formal definition of intuitive geometric definitions.
 ## Formulation
 An inner product on a vector space must satisfy three conditions:
-1. **[[Linearity]]**:
+1. **[[Linear Combination|Linearity]]**:
 	1. Homogeneity: $a\langle \vec{x} \rangle = \langle a\vec{x} \rangle$
 	2. Superposition: $\langle \vec{x} + \vec{y} \rangle = \langle \vec{x} \rangle + \langle \vec{y} \rangle$
 2. **Symmetry**:
